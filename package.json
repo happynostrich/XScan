@@ -1,0 +1,28 @@
+{
+    "name": "xscan",
+    "version": "1.0.2",
+    "description": "XScan - X (Twitter) List Data Scanner with AI Summary",
+    "type": "module",
+    "scripts": {
+      "dev": "wxt",
+      "build": "wxt build",
+      "postinstall": "wxt prepare"
+    },
+    "dependencies": {
+      "wxt": "^0.19.0",
+      "react": "^18.3.1",
+      "react-dom": "^18.3.1",
+      "zustand": "^4.5.2",
+      "dexie": "^3.2.4",
+      "lucide-react": "^0.400.0"
+    },
+    "devDependencies": {
+      "@types/react": "^18.3.3",
+      "@types/react-dom": "^18.3.0",
+      "@types/node": "^20.11.30",
+      "typescript": "^5.4.5",
+      "tailwindcss": "^3.4.1",
+      "autoprefixer": "^10.4.19",
+      "postcss": "^8.4.38"
+    }
+  }
